@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "slug": "ict-7",
+  "repo": "softwarebind/boi-reader-ict-7",
+  "title": "তথ্য ও যোগাযোগ প্রযুক্তি",
+  "subtitle": "সপ্তম শ্রেণি",
+  "classLevels": [
+    7
+  ],
+  "source": "NCTB",
+  "cover": "cover.webp",
+  "pageDir": "pages",
+  "pageCount": 72,
+  "totalPages": 72,
+  "licence": "SEE LICENSE.md",
+  "version": "v1",
+  "generatedAt": "2026-12-28T18:14:49.430Z"
+}
